@@ -61,6 +61,11 @@ svg {
     height: auto;
 }
 
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.25;
+    overflow: visible;
+}
+
 .container,
 .container-fluid {
     width: min(100% - 1.5rem, 1280px);
@@ -204,7 +209,7 @@ svg {
     z-index: 2;
     text-align: center;
     margin: 0 auto;
-    max-width: min(94vw, 860px);
+    max-width: min(96vw, 1200px);
 }
 
 
@@ -228,7 +233,7 @@ svg {
     gap: 0.12rem;
     flex-wrap: nowrap;
     max-width: 100%;
-    overflow: hidden;
+    overflow: visible;
     opacity: 0;
     animation: fadeInUp 0.8s ease 0.4s forwards;
 }
@@ -240,8 +245,12 @@ svg {
     background-clip: text;
     white-space: nowrap;
     display: inline-block;
-    max-width: min(calc(100vw - 3rem), 100%);
-    overflow: hidden;
+    max-width: 100%;
+    overflow: visible;
+    text-overflow: unset;
+    flex-shrink: 0;
+    overflow-wrap: normal;
+    word-break: normal;
 }
 
 .cursor {
@@ -872,11 +881,11 @@ html[data-theme="light"] .hero-greeting {
 
 .hero-title {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(2.2rem, 6vw, 4.6rem);
+    font-size: clamp(1.9rem, 4.8vw, 3.2rem);
     line-height: 1.08;
     letter-spacing: -0.02em;
     text-transform: uppercase;
-    max-width: 700px;
+    max-width: 100%;
     margin-left: auto;
     margin-right: auto;
 }
@@ -1308,11 +1317,23 @@ html[data-theme="light"] .contact-icon {
 /* ==================== RESPONSIVE ==================== */
 @media (max-width: 1200px) {
     .hero-content {
-        max-width: 700px;
+        max-width: min(96vw, 1000px);
     }
 
     .hero-description {
         max-width: 590px;
+    }
+
+    .hero-title {
+        display: block;
+        line-height: 1.15;
+    }
+
+    .typing-text {
+        max-width: none;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        word-break: break-word;
     }
 }
 
@@ -1368,6 +1389,8 @@ html[data-theme="light"] .contact-icon {
 @media (max-width: 768px) {
     .hero-title {
         font-size: 2.5rem;
+        display: block;
+        line-height: 1.15;
     }
     
     .hero-subtitle {
@@ -1375,7 +1398,10 @@ html[data-theme="light"] .contact-icon {
     }
 
     .typing-text {
-        max-width: calc(100vw - 2.6rem);
+        max-width: none;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        word-break: break-word;
     }
     
     .section-title {
@@ -1445,7 +1471,10 @@ html[data-theme="light"] .contact-icon {
     }
 
     .typing-text {
-        max-width: calc(100vw - 2.2rem);
+        max-width: none;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        word-break: break-word;
     }
 
     .container,
@@ -1480,7 +1509,10 @@ html[data-theme="light"] .contact-icon {
     }
 
     .typing-text {
-        max-width: calc(100vw - 1.8rem);
+        max-width: none;
+        white-space: normal;
+        overflow-wrap: anywhere;
+        word-break: break-word;
     }
 
     .hero-greeting {
