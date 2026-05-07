@@ -6,6 +6,10 @@ Um portfólio moderno, responsivo e com identidade visual forte para apresentar 
 ![Feito com](https://img.shields.io/badge/feito%20com-HTML%2FCSS%2FJS-ec4899)
 ![Responsivo](https://img.shields.io/badge/layout-responsivo-22c55e)
 
+## 🌐 Acesse o site
+
+👉 **Portfólio online:** [https://maliraa07.github.io/MeuPortifolio_Dev/](https://maliraa07.github.io/MeuPortifolio_Dev/)
+
 ---
 
 ## ✨ Destaques do projeto
