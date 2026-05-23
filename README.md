@@ -1,44 +1,51 @@
-# 🚀 Portfólio Profissional | Maria Fernanda Silva Lira
+# Portfólio Profissional | Maria Fernanda Silva Lira
 
-Um portfólio moderno, responsivo e com identidade visual forte para apresentar minha jornada em tecnologia, com foco em **Front-End** e visão **Full Stack**.
+Portfólio moderno, responsivo e com identidade visual forte para apresentar minha jornada em tecnologia, com foco em **Front-End** e visão **Full Stack**.
 
-![Status](https://img.shields.io/badge/status-em%20evolu%C3%A7%C3%A3o-8b5cf6)
-![Feito com](https://img.shields.io/badge/feito%20com-HTML%2FCSS%2FJS-ec4899)
+[![Portfólio ao vivo](https://img.shields.io/badge/demo-GitHub%20Pages-8b5cf6)](https://maliraa07.github.io/MeuPortifolio_/)
+[![Repositório](https://img.shields.io/badge/repo-MeuPortifolio_-ec4899)](https://github.com/maliraa07/MeuPortifolio_)
 ![Responsivo](https://img.shields.io/badge/layout-responsivo-22c55e)
 
-## 🌐 Acesse o site
+## Acesse o site
 
-👉 **Portfólio online:** [https://maliraa07.github.io/MeuPortifolio_Dev/](https://maliraa07.github.io/MeuPortifolio_Dev/)
-
----
-
-## ✨ Destaques do projeto
-
-- Hero com efeito de digitação e apresentação profissional
-- Seções completas: `Sobre`, `Formação`, `Habilidades`, `Experiência`, `Projetos` e `Contato`
-- Design dark com gradientes, animações e estilo editorial
-- Alternância de tema `Claro/Escuro` com persistência da escolha
-- Navegação suave entre seções
-- Estrutura pronta para personalização rápida
-- Layout responsivo para desktop, tablet e mobile
+**[maliraa07.github.io/MeuPortifolio_](https://maliraa07.github.io/MeuPortifolio_/)**
 
 ---
 
-## 🧠 Tecnologias utilizadas
+## Destaques
 
-- `HTML5`
-- `CSS3`
-- `JavaScript (ES6+)`
-- `Bootstrap 5`
-- `Bootstrap Icons`
-- `AOS (Animate On Scroll)`
+- Hero com efeito de digitação e CTAs para projetos e contato
+- Seções: Sobre, Formação, Habilidades, Experiência, Projetos e Contato
+- Tema **Claro/Escuro** com preferência salva no navegador
+- Cards de projetos com links para **demo** e **código** no GitHub
+- Animações AOS e navegação suave entre seções
 
 ---
 
-## 🗂️ Estrutura de pastas
+## Projetos em destaque
+
+| Projeto | Stack | Demo |
+| --- | --- | --- |
+| **Horizon** | React, TypeScript, Vite, Zustand | [Abrir](https://maliraa07.github.io/Projeto_Horizon/) |
+| **Estudie** | HTML, CSS, JavaScript | [Abrir](https://maliraa07.github.io/Projeto_Estudie/) |
+| **GameStore** | HTML, CSS, JavaScript | [Abrir](https://maliraa07.github.io/Projeto_GamesStore/) |
+| **VidaPlus** | FastAPI, React, TypeScript | [Abrir](https://maliraa07.github.io/VidaPlus_MariaFLira/) |
+
+---
+
+## Stack do portfólio
+
+- HTML5, CSS3, JavaScript (ES6+)
+- Bootstrap 5 e Bootstrap Icons
+- AOS (Animate On Scroll)
+- Deploy: GitHub Pages
+
+---
+
+## Estrutura de pastas
 
 ```bash
-Meu Portifolio - Site/
+MeuPortifolio_/
 ├── index.html
 ├── css/
 │   └── style.css
@@ -47,53 +54,51 @@ Meu Portifolio - Site/
 └── README.md
 ```
 
+---
 
-## 🎨 Personalização rápida
+## Rodar localmente
 
-### Conteúdo
-- Edite os textos das seções em `index.html`
-- Atualize links de redes e contatos
-- Troque títulos, descrições e tecnologias dos projetos
+```bash
+git clone https://github.com/maliraa07/MeuPortifolio_.git
+cd MeuPortifolio_
+```
 
-### Estilo
-- Ajuste cores e efeitos no `css/style.css`
-- Principais variáveis ficam em `:root`
-
-### Interatividade
-- Ajuste efeito de digitação, scroll e comportamento do formulário em `js/script.js`
-- Configure o botão de tema claro/escuro e preferências salvas em `localStorage`
+Abra `index.html` no navegador (Live Server no VS Code/Cursor também funciona).
 
 ---
 
-## 🛣️ Próximos passos (roadmap)
+## Imagens dos projetos
 
-- [ ] Adicionar versão em inglês
-- [ ] Criar seção de certificados
-- [ ] Adicionar projetos com imagens reais
+Cada card usa `img/projetos/` com suporte a **screenshot real** (PNG ou WebP) ou capa SVG padrão.
+
+| Arquivo (opcional) | Projeto |
+| --- | --- |
+| `horizon.png` | Horizon |
+| `estudie.png` | Estudie |
+| `gamestore.png` | GameStore |
+| `vidaplus.png` | VidaPlus |
+| `python-api.png` | API Python |
+| `portifolio.png` | Este portfólio |
+
+**Como trocar por print real:** abra a demo no navegador → `Win + Shift + S` → salve na pasta acima com o mesmo nome. O site carrega o PNG automaticamente (o SVG fica como fallback).
 
 ---
 
-## 💡 Processo de desenvolvimento
+## Roadmap
 
-Este projeto foi evoluído com apoio de **Cursor IA** e **ChatGPT** para acelerar:
-
-- revisão de texto profissional
-- refinamento visual e UX
-- organização de seções e conteúdo técnico
+- [ ] Versão em inglês
+- [ ] Seção de certificados
 
 ---
 
-## 👩‍💻 Sobre a autora
+## Sobre a autora
 
-**Maria Fernanda Silva Lira**  
-Analista de TI e Desenvolvedora Front-End  
-Foco em interfaces modernas, APIs REST e evolução Full Stack.
+**Maria Fernanda Silva Lira** — Analista de TI e Desenvolvedora Front-End.
 
 - LinkedIn: [mariafernandalira0702](https://www.linkedin.com/in/mariafernandalira0702)
 - GitHub: [maliraa07](https://github.com/maliraa07)
-- Email: `mariafernandalira072020@gmail.com`
+- Email: mariafernandalira072020@gmail.com
 
 ---
 
-### Feito com dedicação, tecnologia e propósito. 💜
-
+Feito com dedicação, tecnologia e propósito.

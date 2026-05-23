@@ -94,9 +94,12 @@ if (navbar && navbarCollapse) {
     });
 }
 
+// ==================== REDUCED MOTION ====================
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
 // ==================== TYPING EFFECT ====================
 const typingText = document.querySelector('.typing-text');
-const phrases = [
+let phrases = window.portfolioTypingPhrases || [
     'Maria Fernanda Silva Lira',
     'Analista de TI Junior',
     'Desenvolvedora Front-End',
@@ -105,9 +108,24 @@ let phraseIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
 let typingDelay = 100;
+let typingTimerId = null;
+
+function getTypingPhrases() {
+    return window.portfolioTypingPhrases || phrases;
+}
+
+function resetTypingCycle() {
+    phraseIndex = 0;
+    charIndex = 0;
+    isDeleting = false;
+    typingDelay = 100;
+    if (typingTimerId) clearTimeout(typingTimerId);
+    if (typingText) typingText.textContent = '';
+}
 
 function typeEffect() {
-    const currentPhrase = phrases[phraseIndex];
+    const activePhrases = getTypingPhrases();
+    const currentPhrase = activePhrases[phraseIndex];
     
     if (isDeleting) {
         typingText.textContent = currentPhrase.substring(0, charIndex - 1);
@@ -124,25 +142,43 @@ function typeEffect() {
         isDeleting = true;
     } else if (isDeleting && charIndex === 0) {
         isDeleting = false;
-        phraseIndex = (phraseIndex + 1) % phrases.length;
+        phraseIndex = (phraseIndex + 1) % activePhrases.length;
         typingDelay = 500;
     }
     
-    setTimeout(typeEffect, typingDelay);
+    typingTimerId = setTimeout(typeEffect, typingDelay);
 }
 
-// Start typing effect when page loads
-window.addEventListener('load', () => {
-    setTimeout(typeEffect, 1000);
+function startTypingEffect() {
+    if (!typingText || prefersReducedMotion) {
+        if (typingText) typingText.textContent = getTypingPhrases()[0] || '';
+        return;
+    }
+    resetTypingCycle();
+    typingTimerId = setTimeout(typeEffect, 1000);
+}
+
+window.addEventListener('portfolio:langchange', () => {
+    startTypingEffect();
 });
 
+window.addEventListener('load', startTypingEffect);
+
 // ==================== AOS INITIALIZATION ====================
-AOS.init({
-    duration: 1000,
-    easing: 'ease-in-out',
-    once: true,
-    offset: 100
-});
+if (!prefersReducedMotion && typeof AOS !== 'undefined') {
+    AOS.init({
+        duration: 1000,
+        easing: 'ease-in-out',
+        once: true,
+        offset: 100
+    });
+} else {
+    document.querySelectorAll('[data-aos]').forEach((el) => {
+        el.removeAttribute('data-aos');
+        el.style.opacity = '1';
+        el.style.transform = 'none';
+    });
+}
 
 // ==================== SKILL PROGRESS BARS ANIMATION ====================
 const animateProgressBars = () => {
@@ -243,8 +279,8 @@ if (contactForm && formMessage) {
 const skillCards = document.querySelectorAll('.skill-category-card');
 const projectCards = document.querySelectorAll('.project-card');
 
-// Add tilt effect on mouse move
-skillCards.forEach(card => {
+// Add tilt effect on mouse move (skip if reduced motion)
+if (!prefersReducedMotion) skillCards.forEach(card => {
     card.addEventListener('mousemove', (e) => {
         const rect = card.getBoundingClientRect();
         const x = e.clientX - rect.left;

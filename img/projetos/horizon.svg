@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Preview Horizon">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#581c87"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect x="40" y="36" width="720" height="32" rx="8" fill="#0f172a" opacity=".55"/>
+  <circle cx="64" cy="52" r="6" fill="#ef4444"/>
+  <circle cx="88" cy="52" r="6" fill="#eab308"/>
+  <circle cx="112" cy="52" r="6" fill="#22c55e"/>
+  <rect x="80" y="110" width="280" height="260" rx="16" fill="#0f172a" opacity=".7"/>
+  <rect x="400" y="110" width="320" height="120" rx="16" fill="url(#accent)" opacity=".85"/>
+  <rect x="400" y="250" width="320" height="120" rx="16" fill="#312e81" opacity=".9"/>
+  <text x="80" y="400" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">Horizon</text>
+  <text x="80" y="432" fill="#c4b5fd" font-family="Segoe UI, sans-serif" font-size="18">Controle de Gastos</text>
+</svg>

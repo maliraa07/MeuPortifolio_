@@ -1,0 +1,5 @@
+Coloque seu currículo em PDF nesta pasta com o nome:
+
+  curriculo-maria-fernanda-lira.pdf
+
+O botão "Baixar currículo" no site aponta para esse arquivo.
