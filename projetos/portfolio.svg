@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Preview Portf�lio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#3b0764"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect x="120" y="120" width="560" height="48" rx="10" fill="url(#accent)" opacity=".9"/>
+  <rect x="120" y="190" width="420" height="24" rx="8" fill="#1e1b4b"/>
+  <rect x="120" y="230" width="500" height="24" rx="8" fill="#1e1b4b"/>
+  <rect x="120" y="290" width="180" height="44" rx="22" fill="url(#accent)"/>
+  <rect x="320" y="290" width="180" height="44" rx="22" fill="#0f172a" opacity=".7"/>
+  <text x="80" y="400" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">Meu Portf�lio</text>
+  <text x="80" y="432" fill="#e9d5ff" font-family="Segoe UI, sans-serif" font-size="18">Maria Fernanda Silva Lira</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Preview API Python">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1917"/>
+      <stop offset="100%" stop-color="#365314"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect x="80" y="100" width="640" height="250" rx="16" fill="#0f172a" opacity=".75"/>
+  <text x="110" y="150" fill="#4ade80" font-family="Consolas, monospace" font-size="22">GET /api/v1/items</text>
+  <text x="110" y="190" fill="#86efac" font-family="Consolas, monospace" font-size="20">POST /api/v1/auth</text>
+  <text x="110" y="230" fill="#a3e635" font-family="Consolas, monospace" font-size="20">Python � FastAPI � REST</text>
+  <text x="80" y="400" fill="#f8fafc" font-family="Segoe UI, sans-serif" font-size="34" font-weight="700">API REST</text>
+  <text x="80" y="432" fill="#bef264" font-family="Segoe UI, sans-serif" font-size="18">Teste T�cnico Python</text>
+</svg>
