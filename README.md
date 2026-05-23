@@ -110,15 +110,10 @@ MeuPortifolio_/
 
 ## Roadmap
 
-<<<<<<< HEAD
 - [X] Versão em inglês  
 - [ ] Seção de certificados  
 - [X] Projetos com imagens reais  
 =======
-- [ ] Versão em inglês  
-- [ ] Seção de certificados  
-- [ ] Projetos com imagens reais  
->>>>>>> 46c9b617f8b4f5579bc5dbe28d8cab65aa1251e6
 
 ---
 
