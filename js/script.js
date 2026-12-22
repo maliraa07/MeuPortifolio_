@@ -100,9 +100,9 @@ const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)
 // ==================== TYPING EFFECT ====================
 const typingText = document.querySelector('.typing-text');
 let phrases = window.portfolioTypingPhrases || [
-    'Maria Fernanda Silva Lira',
-    'Analista de TI Junior',
-    'Desenvolvedora Front-End',
+    'Desenvolvedora Full Stack',
+    'Suporte Técnico N1/N2',
+    'Gestão de TI',
 ];
 let phraseIndex = 0;
 let charIndex = 0;

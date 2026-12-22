@@ -1,5 +1,5 @@
-Coloque seu currículo em PDF nesta pasta com o nome:
+Os botões de download do site apontam para estes arquivos:
 
-  curriculo-maria-fernanda-lira.pdf
-
-O botão "Baixar currículo" no site aponta para esse arquivo.
+  Developer - Maria Fernanda Silva Lira.pdf  → Currículo Developer
+  Suporte - Maria Fernanda Silva Lira.pdf    → Currículo Suporte
+  Gestao - Maria Fernanda Silva Lira.pdf     → Currículo Gestão

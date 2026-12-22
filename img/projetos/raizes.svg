@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Preview Raízes do Nordeste">
+  <rect width="800" height="450" fill="#1a120c"/>
+  <rect x="40" y="36" width="720" height="32" rx="8" fill="#2a1c14"/>
+  <circle cx="64" cy="52" r="6" fill="#c41262"/>
+  <circle cx="88" cy="52" r="6" fill="#e8b15a"/>
+  <circle cx="112" cy="52" r="6" fill="#7d9a62"/>
+  <rect x="70" y="110" width="300" height="220" rx="18" fill="#2a1c14"/>
+  <rect x="400" y="110" width="330" height="100" rx="18" fill="#c41262"/>
+  <rect x="400" y="230" width="330" height="100" rx="18" fill="#3a281c"/>
+  <text x="70" y="390" fill="#f7f4f6" font-family="Segoe UI, sans-serif" font-size="32" font-weight="700">Raízes do Nordeste</text>
+  <text x="70" y="422" fill="#e8b15a" font-family="Segoe UI, sans-serif" font-size="18">Consultoria de Projetos</text>
+</svg>

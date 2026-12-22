@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio de Maria Fernanda Silva Lira — Analista de TI e Desenvolvedora Front-End. Projetos em React, TypeScript, FastAPI e interfaces responsivas.">
+    <meta name="description" content="Portfólio de Maria Fernanda Silva Lira — desenvolvimento Full Stack, suporte técnico N1/N2 e gestão de TI.">
     <meta name="author" content="Maria Fernanda Silva Lira">
     <meta name="keywords" content="Maria Fernanda Silva Lira, portfólio, front-end, React, TypeScript, desenvolvedora">
     <link rel="canonical" href="https://maliraa07.github.io/MeuPortifolio_/">
     <meta property="og:title" content="Maria Fernanda Silva Lira | Portfólio">
-    <meta property="og:description" content="Analista de TI e Desenvolvedora Front-End — projetos web, APIs REST e visão Full Stack.">
+    <meta property="og:description" content="Desenvolvimento Full Stack, suporte técnico N1/N2 e gestão de TI.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://maliraa07.github.io/MeuPortifolio_/">
     <meta property="og:image" content="https://maliraa07.github.io/MeuPortifolio_/img/og-banner.jpg">
@@ -21,53 +21,34 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <title>Maria Fernanda Silva Lira | Portfólio</title>
-    
-    <!-- Bootstrap 5 CSS -->
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <!-- AOS Animation Library -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pink-black.css?v=19">
 </head>
 <body>
     <a class="skip-link" href="#main-content" data-i18n="skip.main">Ir para o conteúdo principal</a>
 
-    <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="navbar">
         <div class="container">
             <a class="navbar-brand fw-bold navbar-brand-name" href="#home" aria-label="Início do portfólio">
                 <span class="brand-gradient" data-i18n="nav.brand">Maria Fernanda Silva Lira</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Abrir menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link" href="#home" data-i18n="nav.home">Início</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#sobre" data-i18n="nav.about">Sobre</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#projetos" data-i18n="nav.projects">Projetos</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#formacao" data-i18n="nav.education">Formação</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#habilidades" data-i18n="nav.skills">Habilidades</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#experiencia" data-i18n="nav.experience">Experiência</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="#contato" data-i18n="nav.contact">Contato</a>
-                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#home" data-i18n="nav.home">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre" data-i18n="nav.about">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experiencia" data-i18n="nav.experience">Experiência</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projetos" data-i18n="nav.projects">Projetos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#habilidades" data-i18n="nav.skills">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#formacao" data-i18n="nav.education">Formação</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato" data-i18n="nav.contact">Contato</a></li>
                     <li class="nav-item d-flex align-items-center ms-lg-1">
                         <button id="langToggle" class="lang-toggle-btn" type="button" aria-label="Alternar idioma">EN</button>
                     </li>
@@ -81,95 +62,104 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <section id="home" class="hero-section">
         <div class="hero-overlay"></div>
         <div class="container" id="main-content">
-            <div class="row align-items-center justify-content-center min-vh-100">
-                <div class="col-lg-9 col-xl-8" data-aos="fade-up">
-                    <div class="hero-content">
-                        <p class="hero-greeting" data-i18n="hero.greeting">Olá, recrutador(a)!</p>
-                        <h1 class="hero-title">
-                            <span class="typing-text"></span>
-                            <span class="cursor">|</span>
-                        </h1>
-                        <p class="hero-manifesto" data-i18n="hero.manifesto">
-                            Construindo soluções web modernas com foco em desempenho, experiência do usuário e escalabilidade.
-                        </p>
-
-                        <div class="hero-buttons mt-4">
-                            <a href="#projetos" class="btn btn-primary btn-lg">
-                                <i class="bi bi-briefcase me-2"></i><span data-i18n="hero.projects">Ver Projetos</span>
+            <div class="hero-stage">
+                <div class="hero-copy" data-aos="fade-up">
+                    <p class="hero-kicker" data-i18n="hero.kicker">Portfólio</p>
+                    <h1 class="hero-name">Maria Fernanda Silva Lira</h1>
+                    <p class="hero-title hero-title--role">
+                        <span data-i18n="hero.iam">Sou</span>
+                        <span class="typing-text"></span>
+                        <span class="cursor">|</span>
+                    </p>
+                    <p class="hero-sub" data-i18n="hero.sub">Desenvolvimento Full Stack, suporte técnico N1/N2 e gestão de TI.</p>
+                    <div class="hero-buttons">
+                        <a href="#projetos" class="btn btn-primary btn-lg">
+                            <span data-i18n="hero.projects">Ver projetos</span>
+                        </a>
+                        <a href="#experiencia" class="btn btn-outline-light btn-lg">
+                            <span data-i18n="hero.seeExp">Ver experiência</span>
+                        </a>
+                    </div>
+                    <div class="hero-meta">
+                        <div class="hero-now-links">
+                            <a href="assets/Developer%20-%20Maria%20Fernanda%20Silva%20Lira.pdf" download="Developer - Maria Fernanda Silva Lira.pdf" class="social-link" aria-label="Currículo Developer" title="Currículo Developer" data-i18n-aria="hero.cvDev">
+                                <i class="bi bi-file-earmark-code"></i>
                             </a>
-                            <a href="assets/curriculo-maria-fernanda-lira.pdf" class="btn btn-outline-light btn-lg" download>
-                                <i class="bi bi-file-earmark-pdf me-2"></i><span data-i18n="hero.cv">Baixar currículo</span>
+                            <a href="assets/Suporte%20-%20Maria%20Fernanda%20Silva%20Lira.pdf" download="Suporte - Maria Fernanda Silva Lira.pdf" class="social-link" aria-label="Currículo Suporte" title="Currículo Suporte" data-i18n-aria="hero.cvSupport">
+                                <i class="bi bi-headset"></i>
+                            </a>
+                            <a href="assets/Gestao%20-%20Maria%20Fernanda%20Silva%20Lira.pdf" download="Gestao - Maria Fernanda Silva Lira.pdf" class="social-link" aria-label="Currículo Gestão" title="Currículo Gestão" data-i18n-aria="hero.cvGestao">
+                                <i class="bi bi-clipboard-data"></i>
                             </a>
                         </div>
-                        <div class="social-links mt-5">
-                            <a href="https://github.com/maliraa07" class="social-link" target="_blank" rel="noopener noreferrer">
-                                <i class="bi bi-github"></i>
-                            </a>
-                            <a href="https://www.linkedin.com/in/mariafernandalira0702" class="social-link" target="_blank" rel="noopener noreferrer">
-                                <i class="bi bi-linkedin"></i>
-                            </a>
-                            <a href="https://www.instagram.com/a_maliraa/" class="social-link" target="_blank" rel="noopener noreferrer">
-                                <i class="bi bi-instagram"></i>
-                            </a>
-                            <a href="mailto:mariafernandalira072020@gmail.com" class="social-link" target="_blank" rel="noopener noreferrer">
-                                <i class="bi bi-envelope"></i>
-                            </a>
+                        <div class="social-links">
+                            <a href="https://github.com/maliraa07" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="https://www.linkedin.com/in/mariafernandalira0702" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="mailto:mariafernandalira072020@gmail.com" class="social-link" aria-label="E-mail"><i class="bi bi-envelope"></i></a>
                         </div>
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="scroll-indicator">
-            <a href="#sobre">
-                <i class="bi bi-chevron-down"></i>
-            </a>
         </div>
     </section>
 
-    <!-- Sobre Section -->
     <section id="sobre" class="py-5">
         <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-10 text-center mb-5" data-aos="fade-up">
-                    <p class="section-eyebrow" data-i18n="about.eyebrow">• Sobre mim •</p>
-                    <h2 class="section-title" data-i18n="about.title">Minha atuação em tecnologia</h2>
-                    <div class="title-underline"></div>
+            <div class="section-head" data-aos="fade-up">
+                <span class="section-index">01</span>
+                <div>
+                    <p class="section-eyebrow" data-i18n="about.eyebrow">Sobre mim</p>
+                    <h2 class="section-title" data-i18n="about.title">Da operação ao código</h2>
+                </div>
+            </div>
+            <div class="fact-row" data-aos="fade-up">
+                <div class="fact-card">
+                    <span data-i18n="about.factRole">Cargo atual</span>
+                    <strong data-i18n="about.factRoleValue">Desenvolvedora Full Stack Jr</strong>
+                </div>
+                <div class="fact-card">
+                    <span data-i18n="about.factSince">Em TI desde</span>
+                    <strong data-i18n="about.factSinceValue">Dezembro de 2020</strong>
+                </div>
+                <div class="fact-card">
+                    <span data-i18n="about.factStudy">Formação em curso</span>
+                    <strong data-i18n="about.factStudyValue">Pós em Engenharia de Software</strong>
                 </div>
             </div>
             <div class="row g-4">
-                <div class="col-lg-7" data-aos="fade-right">
+                <div class="col-lg-7" data-aos="fade-up">
                     <div class="content-panel h-100">
-                        <h4 data-i18n="about.h1">Analista de TI com foco em Front-End</h4>
+                        <h4 data-i18n="about.h1">Desenvolvimento, suporte e gestão de TI</h4>
                         <p data-i18n="about.p1">
-                            Profissional de TI atuando como Analista de TI, com experiência em suporte técnico,
-                            infraestrutura e desenvolvimento de aplicações web modernas.
+                            Comecei em dezembro de 2020 como Jovem Aprendiz na GV do Brasil.
+                            Depois atuei em suporte técnico e cheguei a Analista de TI, com atendimento N1/N2,
+                            GLPI, redes e acompanhamento de chamados.
                         </p>
                         <p data-i18n="about.p2">
-                            Venho direcionando minha evolução para desenvolvimento Front-End com React,
-                            TypeScript, JavaScript, HTML, CSS e Tailwind CSS, criando interfaces responsivas,
-                            dashboards administrativos e aplicações integradas a APIs REST.
+                            Desde maio de 2025, também desenvolvo aplicações web como freelancer.
+                            Trabalho com React, TypeScript e Tailwind CSS, APIs REST em Python, autenticação JWT
+                            e bancos de dados relacionais.
                         </p>
                         <p class="mb-0" data-i18n="about.p3">
-                            Também possuo conhecimentos em backend com Python/FastAPI e bancos relacionais,
-                            o que fortalece minha visão Full Stack para desenvolvimento de soluções escaláveis.
+                            Na Dexian Brasil, em consultoria na Gerdau, fui Analista de Infraestrutura de setembro a dezembro de 2026.
+                            Sigo como desenvolvedora freelancer e na pós-graduação em Engenharia de Software.
                         </p>
                     </div>
                 </div>
-                <div class="col-lg-5" data-aos="fade-left">
+                <div class="col-lg-5" data-aos="fade-up">
                     <div class="content-panel h-100">
                         <h4 data-i18n="about.goalTitle">Objetivo profissional</h4>
                         <p data-i18n="about.goal">
-                            Contribuir com desenvolvimento de sistemas, suporte técnico, infraestrutura e
-                            soluções tecnológicas que gerem eficiência, organização e melhoria contínua.
+                            Continuar crescendo em TI, aprender com constância
+                            e contribuir de forma concreta para o resultado do time.
                         </p>
-                        <h4 class="mt-4" data-i18n="about.toolsTitle">Ferramentas de estudo</h4>
+                        <h4 class="mt-4" data-i18n="about.toolsTitle">Como eu estudo</h4>
                         <p class="mb-0" data-i18n="about.tools">
-                            Uso ferramentas de IA no fluxo de pesquisa, prototipação e revisão de código,
-                            sempre validando decisões técnicas e integrações entre front-end e back-end.
+                            Uso Cursor e ChatGPT para pesquisar, prototipar e revisar.
+                            A decisão técnica eu confiro antes de aplicar.
                         </p>
                     </div>
                 </div>
@@ -177,432 +167,366 @@
         </div>
     </section>
 
-    <!-- Projetos Section -->
-    <section id="projetos" class="py-5 bg-light">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
-                    <p class="section-eyebrow" data-i18n="proj.eyebrow">• Projetos •</p>
-                    <h2 class="section-title" data-i18n="proj.title">Trabalhos em destaque</h2>
-                    <div class="title-underline"></div>
-                </div>
-            </div>
-
-            <article class="project-featured mb-5" data-aos="fade-up">
-                <div class="row g-0 align-items-stretch">
-                    <div class="col-lg-6">
-                        <div class="project-image project-image--featured">
-                            <span class="project-featured-label" data-i18n="proj.featured">Projeto em destaque</span>
-                            <picture class="project-picture">
-                                <source srcset="img/projetos/horizon.webp?v=2" type="image/webp">
-                                <img src="img/projetos/horizon.png?v=2" alt="Horizon — controle de gastos" class="project-thumb" width="800" height="450" loading="eager" decoding="async" onerror="this.onerror=null; this.src='img/projetos/horizon.svg';">
-                            </picture>
-                        </div>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="project-featured-body">
-                            <h3 class="project-title">Horizon — Controle de Gastos</h3>
-                            <p class="project-description">
-                                App estilo SaaS para registrar despesas, acompanhar saldo e visualizar resumos
-                                com React, TypeScript, Vite e Zustand.
-                            </p>
-                            <div class="project-tags mb-4">
-                                <span class="tag">React</span>
-                                <span class="tag">TypeScript</span>
-                                <span class="tag">Vite</span>
-                                <span class="tag">Zustand</span>
-                            </div>
-                            <div class="project-actions">
-                                <a href="https://maliraa07.github.io/Projeto_Horizon/" class="btn btn-primary" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span></a>
-                                <a href="https://github.com/maliraa07/Projeto_Horizon" class="btn btn-outline-light" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
-                    <article class="project-card">
-                        <div class="project-image">
-                            <picture class="project-picture">
-                                <source srcset="img/projetos/estudie.webp" type="image/webp">
-                                <img src="img/projetos/estudie.png" alt="Captura de tela do projeto Estudie — timer de foco" class="project-thumb" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/estudie.svg';">
-                            </picture>
-                            <div class="project-placeholder" aria-hidden="true">
-                                <i class="bi bi-hourglass-split"></i>
-                            </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://maliraa07.github.io/Projeto_Estudie/" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Abrir demo Estudie">
-                                        <i class="bi bi-box-arrow-up-right"></i>
-                                    </a>
-                                    <a href="https://github.com/maliraa07/Projeto_Estudie" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Ver código Estudie no GitHub">
-                                        <i class="bi bi-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h4 class="project-title">Estudie — Timer de Foco</h4>
-                            <p class="project-description">
-                                Pomodoro configurável com trilhas locais e ruído rosa para sessões de estudo
-                                mais produtivas no navegador.
-                            </p>
-                            <div class="project-tags">
-                                <span class="tag">HTML5</span>
-                                <span class="tag">CSS3</span>
-                                <span class="tag">JavaScript</span>
-                            </div>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://maliraa07.github.io/Projeto_Estudie/" class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span></a>
-                            <a href="https://github.com/maliraa07/Projeto_Estudie" class="btn btn-sm btn-outline-light" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span></a>
-                        </div>
-                    </article>
-                </div>
-                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                    <article class="project-card">
-                        <div class="project-image">
-                            <picture class="project-picture">
-                                <source srcset="img/projetos/gamestore.webp" type="image/webp">
-                                <img src="img/projetos/gamestore.png" alt="Captura de tela do projeto GameStore — e-commerce gamer" class="project-thumb" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/gamestore.svg';">
-                            </picture>
-                            <div class="project-placeholder" aria-hidden="true">
-                                <i class="bi bi-controller"></i>
-                            </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://maliraa07.github.io/Projeto_GamesStore/" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Abrir demo GameStore">
-                                        <i class="bi bi-box-arrow-up-right"></i>
-                                    </a>
-                                    <a href="https://github.com/maliraa07/Projeto_GamesStore" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Ver código GameStore no GitHub">
-                                        <i class="bi bi-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h4 class="project-title">GameStore — E-commerce Gamer</h4>
-                            <p class="project-description">
-                                Loja virtual para jogos de PC e console com layout responsivo, catálogo
-                                dinâmico e experiência visual voltada ao público gamer.
-                            </p>
-                            <div class="project-tags">
-                                <span class="tag">HTML5</span>
-                                <span class="tag">CSS3</span>
-                                <span class="tag">JavaScript</span>
-                            </div>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://maliraa07.github.io/Projeto_GamesStore/" class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span></a>
-                            <a href="https://github.com/maliraa07/Projeto_GamesStore" class="btn btn-sm btn-outline-light" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span></a>
-                        </div>
-                    </article>
-                </div>
-                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
-                    <article class="project-card project-card--wip">
-                        <div class="project-image">
-                            <span class="project-status-badge" data-i18n="proj.wip">Em melhorias</span>
-                            <img src="img/projetos/vidaplus.png" alt="Captura de tela do projeto VidaPlus — gestão hospitalar" class="project-thumb" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/vidaplus.svg';">
-                            <div class="project-placeholder" aria-hidden="true">
-                                <i class="bi bi-hospital"></i>
-                            </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://github.com/maliraa07/VidaPlus_MariaFLira" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Ver código VidaPlus no GitHub">
-                                        <i class="bi bi-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h4 class="project-title">VidaPlus — Gestão Hospitalar</h4>
-                            <p class="project-description">
-                                SGHSS com cadastro de pacientes e profissionais, dashboard administrativo,
-                                telemedicina e autenticação integrada. Projeto em evolução contínua.
-                            </p>
-                            <div class="project-tags">
-                                <span class="tag tag-status" data-i18n="proj.wip">Em melhorias</span>
-                                <span class="tag">FastAPI</span>
-                                <span class="tag">React</span>
-                                <span class="tag">TypeScript</span>
-                                <span class="tag">SQLAlchemy</span>
-                            </div>
-                        </div>
-                        <div class="project-actions">
-                            <span class="btn btn-sm btn-status" aria-label="Demo indisponível — projeto em melhorias" data-i18n="proj.wip">Em melhorias</span>
-                            <a href="https://github.com/maliraa07/VidaPlus_MariaFLira" class="btn btn-sm btn-outline-light" target="_blank" rel="noopener noreferrer">Código</a>
-                        </div>
-                    </article>
-                </div>
-                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                    <article class="project-card">
-                        <div class="project-image">
-                            <img src="img/projetos/python-api.png" alt="Captura do teste técnico API REST em Python" class="project-thumb" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/python-api.svg';">
-                            <div class="project-placeholder" aria-hidden="true">
-                                <i class="bi bi-code-slash"></i>
-                            </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://github.com/maliraa07/teste-tecnico-python-backend" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Ver teste técnico Python no GitHub">
-                                        <i class="bi bi-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h4 class="project-title">API REST — Teste Técnico Python</h4>
-                            <p class="project-description">
-                                Backend com CRUD, regras de negócio e boas práticas desenvolvido no processo
-                                seletivo SouJunior (Python).
-                            </p>
-                            <div class="project-tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">API REST</span>
-                                <span class="tag">Backend</span>
-                            </div>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://github.com/maliraa07/teste-tecnico-python-backend" class="btn btn-sm btn-outline-light w-100" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.repo">Ver repositório</span></a>
-                        </div>
-                    </article>
-                </div>
-                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
-                    <article class="project-card">
-                        <div class="project-image">
-                            <picture class="project-picture">
-                                <source srcset="img/projetos/portifolio.webp" type="image/webp">
-                                <img src="img/projetos/portifolio.png" alt="Captura de tela deste portfólio profissional" class="project-thumb" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/portfolio.svg';">
-                            </picture>
-                            <div class="project-placeholder" aria-hidden="true">
-                                <i class="bi bi-person-workspace"></i>
-                            </div>
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="https://maliraa07.github.io/MeuPortifolio_/" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Abrir este portfólio">
-                                        <i class="bi bi-box-arrow-up-right"></i>
-                                    </a>
-                                    <a href="https://github.com/maliraa07/MeuPortifolio_" class="project-link" target="_blank" rel="noopener noreferrer" aria-label="Ver código do portfólio no GitHub">
-                                        <i class="bi bi-github"></i>
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <h4 class="project-title">Este portfólio</h4>
-                            <p class="project-description">
-                                Site de apresentação profissional com tema claro/escuro, animações AOS,
-                                digitação no hero e deploy em GitHub Pages.
-                            </p>
-                            <div class="project-tags">
-                                <span class="tag">HTML5</span>
-                                <span class="tag">CSS3</span>
-                                <span class="tag">Bootstrap 5</span>
-                                <span class="tag">AOS</span>
-                            </div>
-                        </div>
-                        <div class="project-actions">
-                            <a href="https://maliraa07.github.io/MeuPortifolio_/" class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span></a>
-                            <a href="https://github.com/maliraa07/MeuPortifolio_" class="btn btn-sm btn-outline-light" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span></a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Formacao Section -->
-    <section id="formacao" class="py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
-                    <p class="section-eyebrow" data-i18n="edu.eyebrow">• Formação acadêmica •</p>
-                    <h2 class="section-title" data-i18n="edu.title">Base em tecnologia e evolução contínua</h2>
-                    <div class="title-underline"></div>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="content-panel h-100">
-                        <h4 data-i18n="edu.ads">Análise e Desenvolvimento de Sistemas</h4>
-                        <p class="timeline-meta" data-i18n="edu.adsMeta">Graduação concluída</p>
-                        <p class="mb-0" data-i18n="edu.adsDesc">
-                            Formação que consolidou fundamentos de desenvolvimento de software, lógica de
-                            programação, bancos de dados, engenharia de requisitos e arquitetura de sistemas.
-                        </p>
-                    </div>
-                </div>
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="content-panel h-100">
-                        <h4 data-i18n="edu.post">Pós-graduação em Desenvolvimento Full Stack</h4>
-                        <p class="timeline-meta" data-i18n="edu.postMeta">Em andamento</p>
-                        <p class="mb-0" data-i18n="edu.postDesc">
-                            Aprimoramento em aplicações web modernas, integrações com APIs, boas práticas de
-                            front-end e back-end, além de foco em escalabilidade e experiência do usuário.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Habilidades Section -->
-    <section id="habilidades" class="py-5">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
-                    <p class="section-eyebrow" data-i18n="skills.eyebrow">• Stack técnico •</p>
-                    <h2 class="section-title" data-i18n="skills.title">Habilidades</h2>
-                    <div class="title-underline"></div>
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="skill-category-card h-100">
-                        <div class="skill-icon">
-                            <i class="bi bi-window"></i>
-                        </div>
-                        <h4 class="mt-3">Front-End</h4>
-                        <ul class="skill-list-clean">
-                            <li>React</li>
-                            <li>TypeScript</li>
-                            <li>JavaScript</li>
-                            <li>HTML5 e CSS3</li>
-                            <li>Tailwind CSS</li>
-                            <li>Componentização e responsividade</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="skill-category-card h-100">
-                        <div class="skill-icon">
-                            <i class="bi bi-server"></i>
-                        </div>
-                        <h4 class="mt-3">Back-End</h4>
-                        <ul class="skill-list-clean">
-                            <li>Python</li>
-                            <li>FastAPI</li>
-                            <li>Flask</li>
-                            <li>SQLAlchemy</li>
-                            <li>APIs REST</li>
-                            <li>JWT Authentication</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="skill-category-card h-100">
-                        <div class="skill-icon">
-                            <i class="bi bi-tools"></i>
-                        </div>
-                        <h4 class="mt-3">Infraestrutura e Suporte</h4>
-                        <ul class="skill-list-clean">
-                            <li>GLPI</li>
-                            <li>Windows 10/11</li>
-                            <li>TCP/IP e redes</li>
-                            <li>Ubiquiti e Intelbras</li>
-                            <li>ERP TOTVS e Office 365</li>
-                            <li>AnyDesk, TeamViewer, UltraViewer</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experiencia Section -->
     <section id="experiencia" class="py-5 bg-light">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
-                    <p class="section-eyebrow" data-i18n="exp.eyebrow">• Experiência profissional •</p>
-                    <h2 class="section-title" data-i18n="exp.title">Minha jornada</h2>
-                    <div class="title-underline"></div>
+            <div class="section-head" data-aos="fade-up">
+                <span class="section-index">02</span>
+                <div>
+                    <p class="section-eyebrow" data-i18n="exp.eyebrow">Experiência</p>
+                    <h2 class="section-title" data-i18n="exp.title">O caminho até aqui</h2>
                 </div>
             </div>
-            <div class="row g-4">
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-                    <div class="content-panel h-100">
-                        <h4>GV do Brasil - Analista de TI</h4>
-                        <p class="timeline-meta">Atual</p>
+            <div class="highlight-row" data-aos="fade-up">
+                <div class="highlight-card">
+                    <strong data-i18n="exp.hl1">1.200 chamados</strong>
+                    <p data-i18n="exp.hl1p">Encerrados entre janeiro e agosto de 2026, com avaliação 5 no período.</p>
+                </div>
+                <div class="highlight-card">
+                    <strong data-i18n="exp.hl2">1º lugar</strong>
+                    <p data-i18n="exp.hl2p">Reconhecimento recorrente nos indicadores de excelência, atendimento e suporte.</p>
+                </div>
+                <div class="highlight-card">
+                    <strong data-i18n="exp.hl3">~150 chamados</strong>
+                    <p data-i18n="exp.hl3p">Média mensal acompanhada e solucionada, com prioridade e prazo em dia.</p>
+                </div>
+            </div>
+            <div class="role-list">
+                <article class="role-row role-row--current" data-aos="fade-up">
+                    <p class="role-when" data-i18n="exp.freeWhen">Mai/2025 — Atual</p>
+                    <div>
+                        <h3 data-i18n="exp.freeRole">Desenvolvedora Full Stack</h3>
+                        <p class="career-company" data-i18n="exp.freeOrg">Freelancer</p>
                         <ul class="experience-list mb-0">
-                            <li>Atendimento técnico via GLPI e gestão de incidentes conforme SLA</li>
-                            <li>Suporte N1/N2 para usuários e sistemas corporativos</li>
-                            <li>Diagnóstico e resolução de problemas de hardware e software</li>
-                            <li>Suporte a ambientes Windows, infraestrutura e redes</li>
-                            <li>Documentação técnica e procedimentos operacionais</li>
+                            <li data-i18n="exp.free1">Aplicações e sistemas web sob demanda, no front-end e no back-end</li>
+                            <li data-i18n="exp.free2">Interfaces responsivas e componentizadas com React, TypeScript, JavaScript e Tailwind CSS</li>
+                            <li data-i18n="exp.free3">APIs REST com Python, FastAPI e Flask, com JWT e proteção de rotas</li>
+                            <li data-i18n="exp.free4">Integração com bancos relacionais por meio de SQL e SQLAlchemy</li>
+                            <li data-i18n="exp.free5">Versionamento com Git/GitHub e documentação de endpoints no Swagger/OpenAPI</li>
                         </ul>
                     </div>
-                </div>
-                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
-                    <div class="content-panel h-100">
-                        <h4>Freelancer - Desenvolvimento Full Stack</h4>
-                        <p class="timeline-meta">Projetos independentes</p>
+                </article>
+                <article class="role-row" data-aos="fade-up">
+                    <p class="role-when" data-i18n="exp.dexianWhen">Set/2026 — Dez/2026</p>
+                    <div>
+                        <h3 data-i18n="exp.dexianRole">Analista de Infraestrutura</h3>
+                        <p class="career-company" data-i18n="exp.dexianOrg">Dexian Brasil · Consultoria Gerdau</p>
                         <ul class="experience-list mb-0">
-                            <li>Desenvolvimento de aplicações web e sistemas acadêmicos</li>
-                            <li>Criação de APIs REST e integrações entre front-end e back-end</li>
-                            <li>Dashboards administrativos com foco em usabilidade</li>
-                            <li>Estruturação de banco de dados e organização técnica</li>
-                            <li>Produção de documentação técnica e acadêmica</li>
+                            <li data-i18n="exp.dexian1">Atendimento e suporte técnico, com registro e acompanhamento das solicitações</li>
+                            <li data-i18n="exp.dexian2">Preparação, configuração e padronização de notebooks e desktops Dell</li>
+                            <li data-i18n="exp.dexian3">Instalação de sistemas operacionais via rede e configuração de BIOS/UEFI</li>
+                            <li data-i18n="exp.dexian4">Diagnóstico de falhas de hardware, software e conectividade</li>
+                            <li data-i18n="exp.dexian5">Padrões corporativos de configuração, segurança e qualidade</li>
                         </ul>
                     </div>
-                </div>
+                </article>
+                <article class="role-row" data-aos="fade-up">
+                    <p class="role-when" data-i18n="exp.gvWhen">Dez/2022 — Ago/2026</p>
+                    <div>
+                        <h3 data-i18n="exp.gvRole">Analista de TI</h3>
+                        <p class="career-company" data-i18n="exp.gvOrg">GV do Brasil</p>
+                        <ul class="experience-list mb-0">
+                            <li data-i18n="exp.gv1">Atendimento N1/N2, presencial e remoto, com chamados no GLPI, SLA e satisfação</li>
+                            <li data-i18n="exp.gv2">Incidentes de hardware, software, Windows, impressoras, telefonia, sistemas e conectividade</li>
+                            <li data-i18n="exp.gv3">Usuários, acessos e permissões, com apoio a Active Directory e TOTVS</li>
+                            <li data-i18n="exp.gv4">Redes com Ubiquiti, Intelbras, switches, roteadores e access points</li>
+                            <li data-i18n="exp.gv5">Inventário, ativos, backup, documentação técnica e procedimentos operacionais</li>
+                            <li data-i18n="exp.gv6">Análise de ocorrências, melhoria de processos e orientação de novos integrantes</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="role-row" data-aos="fade-up">
+                    <p class="role-when" data-i18n="exp.resolveWhen">Mar/2022 — Dez/2022</p>
+                    <div>
+                        <h3 data-i18n="exp.resolveRole">Auxiliar de Suporte Técnico</h3>
+                        <p class="career-company" data-i18n="exp.resolveOrg">Resolve Serviços Empresariais</p>
+                        <ul class="experience-list mb-0">
+                            <li data-i18n="exp.resolve1">Suporte terceirizado à GV do Brasil, com atendimento a usuários</li>
+                            <li data-i18n="exp.resolve2">Diagnóstico e suporte a computadores, periféricos, sistemas e infraestrutura</li>
+                            <li data-i18n="exp.resolve3">Organização e acompanhamento das demandas de atendimento</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="role-row" data-aos="fade-up">
+                    <p class="role-when" data-i18n="exp.apprenticeWhen">Dez/2020 — Mar/2022</p>
+                    <div>
+                        <h3 data-i18n="exp.apprenticeRole">Jovem Aprendiz Administrativo e TI</h3>
+                        <p class="career-company">GV do Brasil</p>
+                        <ul class="experience-list mb-0">
+                            <li data-i18n="exp.apprentice1">Apoio às rotinas administrativas e operacionais da área de TI</li>
+                            <li data-i18n="exp.apprentice2">Organização de documentos e controles internos</li>
+                            <li data-i18n="exp.apprentice3">Atendimento às demandas da equipe</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Contato Section -->
-    <section id="contato" class="py-5">
+    <section id="projetos" class="py-5">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
-                    <p class="section-eyebrow" data-i18n="contact.eyebrow">• Contato •</p>
-                    <h2 class="section-title" data-i18n="contact.title">Vamos conversar?</h2>
-                    <div class="title-underline"></div>
+            <div class="section-head" data-aos="fade-up">
+                <span class="section-index">03</span>
+                <div>
+                    <p class="section-eyebrow" data-i18n="proj.eyebrow">Projetos</p>
+                    <h2 class="section-title" data-i18n="proj.title">O que eu construí</h2>
+                </div>
+            </div>
 
-                </div>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <a href="mailto:mariafernandalira072020@gmail.com" class="contact-info-card h-100 contact-info-link">
-                        <div class="contact-icon">
-                            <i class="bi bi-envelope-fill"></i>
+            <div class="showcase-list">
+                <article class="showcase" data-aos="fade-up">
+                    <div class="showcase-media">
+                        <picture>
+                            <source srcset="img/projetos/horizon.webp?v=2" type="image/webp">
+                            <img src="img/projetos/horizon.png?v=2" alt="Horizon — controle de gastos" width="800" height="450" loading="eager" decoding="async" onerror="this.onerror=null; this.src='img/projetos/horizon.svg';">
+                        </picture>
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="showcase-label" data-i18n="proj.labelApp">Aplicação web</p>
+                        <h3>Horizon — Controle de Gastos</h3>
+                        <div class="showcase-panel">
+                            <p data-i18n="proj.horizon">Dashboard responsivo para gestão de despesas, com categorização, gráficos, exportação CSV e autenticação.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span>
+                            </div>
                         </div>
-                        <h5>Email</h5>
-                        <p>mariafernandalira072020@gmail.com</p>
-                    </a>
-                </div>
-                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <a href="https://www.instagram.com/a_maliraa/" class="contact-info-card h-100 contact-info-link" target="_blank" rel="noopener noreferrer">
-                        <div class="contact-icon">
-                            <i class="bi bi-instagram"></i>
+                        <div class="showcase-links">
+                            <a href="https://maliraa07.github.io/Projeto_Horizon/" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span> <i class="bi bi-box-arrow-up-right"></i></a>
+                            <a href="https://github.com/maliraa07/Projeto_Horizon" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span> <i class="bi bi-github"></i></a>
                         </div>
-                        <h5>Instagram</h5>
-                        <p>@a_maliraa</p>
-                    </a>
-                </div>
-                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <a href="https://www.linkedin.com/in/mariafernandalira0702" class="contact-info-card h-100 contact-info-link" target="_blank" rel="noopener noreferrer">
-                        <div class="contact-icon">
-                            <i class="bi bi-linkedin"></i>
+                    </div>
+                </article>
+
+                <article class="showcase showcase--flip" data-aos="fade-up">
+                    <div class="showcase-media">
+                        <img src="img/projetos/raizes.png" alt="Captura de tela do projeto Raízes do Nordeste" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/raizes.svg';">
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="showcase-label" data-i18n="proj.labelFront">Front-end</p>
+                        <h3>Raízes do Nordeste — Consultoria de Projetos</h3>
+                        <div class="showcase-panel">
+                            <p data-i18n="proj.raizes">Aplicação web com foco em interface, componentização e organização do front-end, em React, Vite e TypeScript.</p>
+                            <div class="project-tags">
+                                <span class="tag">React</span><span class="tag">Vite</span><span class="tag">TypeScript</span>
+                            </div>
                         </div>
-                        <h5>LinkedIn</h5>
-                        <p>linkedin.com/in/mariafernandalira0702</p>
-                    </a>
-                </div>
-            </div>
-            <div class="text-center mt-5" data-aos="fade-up">
-                <a href="https://github.com/maliraa07" target="_blank" rel="noopener noreferrer" class="btn btn-primary me-2 mb-2">
-                    <i class="bi bi-github me-2"></i>GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/mariafernandalira0702" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light mb-2">
-                    <i class="bi bi-linkedin me-2"></i>LinkedIn
-                </a>
+                        <div class="showcase-links">
+                            <a href="https://6acbd4496--raizesdonordesteunintersilvanasiqueir.netlify.app" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span> <i class="bi bi-box-arrow-up-right"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="showcase" data-aos="fade-up">
+                    <div class="showcase-media">
+                        <picture>
+                            <source srcset="img/projetos/estudie.webp" type="image/webp">
+                            <img src="img/projetos/estudie.png" alt="Captura de tela do projeto Estudie — timer de foco" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/estudie.svg';">
+                        </picture>
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="showcase-label" data-i18n="proj.labelFront">Front-end</p>
+                        <h3>Estudie — Timer de Foco</h3>
+                        <div class="showcase-panel">
+                            <p data-i18n="proj.estudie">Aplicação de produtividade com técnica Pomodoro, sons ambientes e player.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="showcase-links">
+                            <a href="https://maliraa07.github.io/Projeto_Estudie/" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span> <i class="bi bi-box-arrow-up-right"></i></a>
+                            <a href="https://github.com/maliraa07/Projeto_Estudie" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span> <i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="showcase showcase--flip" data-aos="fade-up">
+                    <div class="showcase-media">
+                        <picture>
+                            <source srcset="img/projetos/gamestore.webp" type="image/webp">
+                            <img src="img/projetos/gamestore.png" alt="Captura de tela do projeto GameStore — e-commerce gamer" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/gamestore.svg';">
+                        </picture>
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="showcase-label" data-i18n="proj.labelFront">Front-end</p>
+                        <h3>GameStore — E-commerce Gamer</h3>
+                        <div class="showcase-panel">
+                            <p data-i18n="proj.gamestore">Uma loja de jogos para PC e console, com catálogo dinâmico e layout feito para o público gamer.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="showcase-links">
+                            <a href="https://maliraa07.github.io/Projeto_GamesStore/" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span> <i class="bi bi-box-arrow-up-right"></i></a>
+                            <a href="https://github.com/maliraa07/Projeto_GamesStore" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span> <i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="showcase" data-aos="fade-up">
+                    <div class="showcase-media">
+                        <img src="img/projetos/vidaplus.png" alt="Captura de tela do projeto VidaPlus — gestão hospitalar" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/vidaplus.svg';">
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="showcase-label" data-i18n="proj.wip">Em evolução</p>
+                        <h3>VidaPlus — Gestão Hospitalar</h3>
+                        <div class="showcase-panel">
+                            <p data-i18n="proj.vidaplus">Um sistema hospitalar com cadastro, painel administrativo, telemedicina e autenticação. Ainda em evolução.</p>
+                            <div class="project-tags">
+                                <span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">SQLAlchemy</span>
+                            </div>
+                        </div>
+                        <div class="showcase-links">
+                            <a href="https://github.com/maliraa07/VidaPlus_MariaFLira" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span> <i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="showcase showcase--flip" data-aos="fade-up">
+                    <div class="showcase-media">
+                        <img src="img/projetos/python-api.png" alt="Captura do teste técnico API REST em Python" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/python-api.svg';">
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="showcase-label" data-i18n="proj.labelBack">Backend</p>
+                        <h3>API REST — Teste Técnico Python</h3>
+                        <div class="showcase-panel">
+                            <p data-i18n="proj.api">Uma API em Python com CRUD e regras de negócio, desenvolvida no processo seletivo da SouJunior.</p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span><span class="tag">API REST</span><span class="tag">Backend</span>
+                            </div>
+                        </div>
+                        <div class="showcase-links">
+                            <a href="https://github.com/maliraa07/teste-tecnico-python-backend" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.repo">Ver repositório</span> <i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="showcase" data-aos="fade-up">
+                    <div class="showcase-media">
+                        <picture>
+                            <source srcset="img/projetos/portifolio.webp" type="image/webp">
+                            <img src="img/projetos/portifolio.png" alt="Captura de tela deste portfólio profissional" width="800" height="450" loading="lazy" decoding="async" onerror="this.onerror=null; this.src='img/projetos/portfolio.svg';">
+                        </picture>
+                    </div>
+                    <div class="showcase-copy">
+                        <p class="showcase-label" data-i18n="proj.labelSite">Este site</p>
+                        <h3>Este portfólio</h3>
+                        <div class="showcase-panel">
+                            <p data-i18n="proj.site">Apresentação de projetos e competências técnicas, com tema claro e escuro.</p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Bootstrap 5</span><span class="tag">AOS</span>
+                            </div>
+                        </div>
+                        <div class="showcase-links">
+                            <a href="https://maliraa07.github.io/MeuPortifolio_/" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.demo">Demo</span> <i class="bi bi-box-arrow-up-right"></i></a>
+                            <a href="https://github.com/maliraa07/MeuPortifolio_" target="_blank" rel="noopener noreferrer"><span data-i18n="proj.code">Código</span> <i class="bi bi-github"></i></a>
+                        </div>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <section id="habilidades" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="section-index">04</span>
+                <div>
+                    <p class="section-eyebrow" data-i18n="skills.eyebrow">Tecnologias</p>
+                    <h2 class="section-title" data-i18n="skills.title">O que eu uso</h2>
+                </div>
+            </div>
+            <div class="skill-board">
+                <article class="skill-group" data-aos="fade-up">
+                    <h4 data-i18n="skills.dev">Desenvolvimento</h4>
+                    <div class="skill-chips">
+                        <span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Vite</span><span>Python</span><span>FastAPI</span><span>Flask</span><span>APIs REST</span><span>JWT</span>
+                    </div>
+                </article>
+                <article class="skill-group" data-aos="fade-up" data-aos-delay="80">
+                    <h4 data-i18n="skills.data">Banco de dados</h4>
+                    <div class="skill-chips">
+                        <span>SQL</span><span>SQLite</span><span>MySQL</span><span>SQL Server</span><span>MongoDB</span><span>SQLAlchemy</span>
+                    </div>
+                </article>
+                <article class="skill-group" data-aos="fade-up" data-aos-delay="120">
+                    <h4 data-i18n="skills.infra">Infraestrutura e suporte</h4>
+                    <div class="skill-chips">
+                        <span>Windows 7/10/11</span><span>Active Directory</span><span>Microsoft 365</span><span>TCP/IP</span><span>Ubiquiti</span><span>Intelbras</span><span>GLPI</span><span>TOTVS</span><span>Hyper-V</span><span>Grafana</span><span>WSUS</span><span>ITSM</span><span>Backup</span><span>N1/N2</span>
+                    </div>
+                </article>
+                <article class="skill-group" data-aos="fade-up" data-aos-delay="160">
+                    <h4 data-i18n="skills.tools">Ferramentas</h4>
+                    <div class="skill-chips">
+                        <span>Git</span><span>GitHub</span><span>Postman</span><span>Swagger/OpenAPI</span><span>Cursor</span><span>ChatGPT</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="formacao" class="py-5">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="section-index">05</span>
+                <div>
+                    <p class="section-eyebrow" data-i18n="edu.eyebrow">Estudos</p>
+                    <h2 class="section-title" data-i18n="edu.title">Formação</h2>
+                </div>
+            </div>
+            <div class="role-list">
+                <article class="role-row" data-aos="fade-up">
+                    <p class="role-when" data-i18n="edu.postWhen">Mai/2026 – Em andamento</p>
+                    <div>
+                        <h3 data-i18n="edu.post">Pós-graduação em Engenharia de Software</h3>
+                        <p class="career-company" data-i18n="edu.postOrg">Descomplica UniAmérica · Cursando</p>
+                        <p class="mb-0" data-i18n="edu.postDesc">Pós em andamento, com foco em engenharia de software, aplicações web e integração com APIs.</p>
+                    </div>
+                </article>
+                <article class="role-row" data-aos="fade-up">
+                    <p class="role-when" data-i18n="edu.adsWhen">Fev/2023 – Mai/2025</p>
+                    <div>
+                        <h3 data-i18n="edu.ads">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+                        <p class="career-company" data-i18n="edu.adsOrg">UNINTER · Concluído</p>
+                        <p class="mb-0" data-i18n="edu.adsDesc">Formação que consolidou desenvolvimento, bancos de dados, requisitos e arquitetura de sistemas.</p>
+                    </div>
+                </article>
+                <article class="role-row" data-aos="fade-up">
+                    <p class="role-when" data-i18n="edu.admWhen">2021 – 2022</p>
+                    <div>
+                        <h3 data-i18n="edu.adm">Técnico em Administração</h3>
+                        <p class="career-company" data-i18n="edu.admOrg">ETEC João Gomes de Araújo</p>
+                        <p class="mb-0" data-i18n="edu.admDesc">Organização e rotinas administrativas, uma base útil no dia a dia de TI.</p>
+                    </div>
+                </article>
+                <article class="role-row" data-aos="fade-up">
+                    <p class="role-when" data-i18n="edu.tecWhen">2018 – 2020</p>
+                    <div>
+                        <h3 data-i18n="edu.tec">Técnico em Informática</h3>
+                        <p class="career-company" data-i18n="edu.tecOrg">ETEC João Gomes de Araújo</p>
+                        <p class="mb-0" data-i18n="edu.tecDesc">Hardware, sistemas, redes e suporte: o começo desta trajetória em tecnologia.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5 bg-light">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="section-index">06</span>
+                <div>
+                    <p class="section-eyebrow" data-i18n="contact.eyebrow">Contato</p>
+                    <h2 class="section-title" data-i18n="contact.title">Vamos conversar?</h2>
+                </div>
+            </div>
+            <p class="contact-lead" data-i18n="contact.lead">Estou aberta a oportunidades em desenvolvimento, suporte e gestão de TI. Se tiver uma vaga ou um projeto, vamos conversar.</p>
+            <div class="contact-icons" data-aos="fade-up">
+                <a href="mailto:mariafernandalira072020@gmail.com" class="contact-icon-link" aria-label="E-mail"><i class="bi bi-envelope-fill"></i></a>
+                <a href="https://www.linkedin.com/in/mariafernandalira0702" class="contact-icon-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="https://github.com/maliraa07" class="contact-icon-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+            </div>
+        </div>
+    </section>
+
     <footer class="footer py-4">
         <div class="container">
             <div class="row align-items-center">
@@ -611,36 +535,22 @@
                 </div>
                 <div class="col-md-6 text-center text-md-end">
                     <div class="footer-social">
-                        <a href="https://github.com/maliraa07" class="footer-social-link" target="_blank" rel="noopener noreferrer">
-                            <i class="bi bi-github"></i>
-                        </a>
-                        <a href="https://www.linkedin.com/in/mariafernandalira0702" class="footer-social-link" target="_blank" rel="noopener noreferrer">
-                            <i class="bi bi-linkedin"></i>
-                        </a>
-                        <a href="https://www.instagram.com/a_maliraa/" class="footer-social-link" target="_blank" rel="noopener noreferrer">
-                            <i class="bi bi-instagram"></i>
-                        </a>
-                        <a href="mailto:mariafernandalira072020@gmail.com" class="footer-social-link" target="_blank" rel="noopener noreferrer">
-                            <i class="bi bi-envelope"></i>
-                        </a>
+                        <a href="https://github.com/maliraa07" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/in/mariafernandalira0702" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="mailto:mariafernandalira072020@gmail.com" class="footer-social-link" aria-label="E-mail"><i class="bi bi-envelope"></i></a>
                     </div>
                 </div>
             </div>
         </div>
     </footer>
 
-    <!-- Back to Top Button -->
-    <button id="backToTop" class="back-to-top">
+    <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
         <i class="bi bi-arrow-up"></i>
     </button>
 
-    <!-- Bootstrap 5 JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- AOS Animation Library -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Custom JS -->
-    <script src="js/i18n.js"></script>
-    <script src="js/script.js"></script>
+    <script src="js/i18n.js?v=15"></script>
+    <script src="js/script.js?v=9"></script>
 </body>
 </html>
-

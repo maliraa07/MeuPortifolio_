@@ -1,10 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="MFSL">
-  <defs>
-    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#a855f7"/>
-      <stop offset="100%" stop-color="#ec4899"/>
-    </linearGradient>
-  </defs>
-  <rect width="32" height="32" rx="8" fill="#0f172a"/>
-  <text x="16" y="21" text-anchor="middle" fill="url(#g)" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">MF</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="MF">
+  <rect width="32" height="32" rx="8" fill="#000000"/>
+  <text x="16" y="21" text-anchor="middle" fill="#c41262" font-family="Segoe UI,sans-serif" font-size="11" font-weight="700">MF</text>
 </svg>
